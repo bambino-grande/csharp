@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FantasyBattleSimulator/FantasyBattleSimulator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FantasyBattleSimulator.Tests/FantasyBattleSimulator.Tests.csproj" />
+  </Folder>
+</Solution>
