@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FileSystemSimulator.Core/FileSystemSimulator.Core.csproj" />
+    <Project Path="src/FileSystemSimulator.Cli/FileSystemSimulator.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FileSystemSimulator.Tests/FileSystemSimulator.Tests.csproj" />
+  </Folder>
+</Solution>
